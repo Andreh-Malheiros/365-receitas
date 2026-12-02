@@ -14,4 +14,5 @@ h2{font-size:22px;font-weight:800;text-align:center;margin-bottom:12px}
 .list{list-style:none;margin:10px 0}.list li{background:#fff;border-radius:12px;padding:12px 14px;margin-bottom:8px;font-weight:600}.list li:before{content:"✅ "}.list.nocheck li:before{content:""}
 .price{text-align:center;margin:16px 0}.price .from{color:#a8a29e;text-decoration:line-through}.price .now{font-size:40px;font-weight:900;color:#16a34a;line-height:1.1}
 .kiwify-slot{border:2px dashed #a8a29e;border-radius:14px;padding:18px;text-align:center;color:#78716c;margin:16px 0}
+.kiwify-box{margin:18px 0;text-align:center}
 footer{text-align:center;font-size:13px;color:#78716c;padding:28px 18px 40px}
