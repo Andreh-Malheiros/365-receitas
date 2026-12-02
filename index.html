@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>365 Receitas Sem Açúcar, Sem Glúten e Sem Lactose</title>
+<meta name="description" content="365 receitas práticas e saborosas sem açúcar, sem glúten e sem lactose. Acesso imediato por e-mail e WhatsApp. Garantia de 15 dias.">
+<meta property="og:title" content="365 Receitas Sem Açúcar, Sem Glúten e Sem Lactose">
+<meta property="og:description" content="Receitas práticas para comer bem todos os dias sem abrir mão do prazer à mesa.">
+<meta property="og:image" content="assets/capas/365-receitas-sem-acucar-sem-gluten-sem-lactose.png">
+
+<!-- ===================== CONFIGURAÇÃO (só IDs públicos; nada de chave secreta aqui) ===================== -->
+<script>
+window.SVA = {
+  META_PIXEL_ID: "984184437795337",                // pixel novo do 365 Receitas (nunca o da página de referência)
+  CLARITY_ID: "zmu30cfiko",            // Microsoft Clarity — projeto "365 Receitas"
+  GA_ID: "G-KNJM9F37E5",                        // ID do Google Analytics (G-XXXXXXX)
+  CHECKOUT_BASICA: "https://pay.kiwify.com.br/9bG3XFZ",                // link Kiwify — Oferta Básica R$10 (Gerenciador de Produtos)
+  CHECKOUT_SUPER: "https://pay.kiwify.com.br/H0MzEp1"                  // link Kiwify — Super Oferta R$18 (Gerenciador de Produtos)
+};
+</script>
+
+<!-- Meta Pixel -->
+<script>
+if (SVA.META_PIXEL_ID) {
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', SVA.META_PIXEL_ID); fbq('track', 'PageView');
+fbq('track', 'ViewContent', {content_name: '365 Receitas', currency: 'BRL', value: 10});
+}
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=984184437795337&ev=PageView&noscript=1"></noscript>
+<!-- UTMify: repassa as UTMs para o checkout -->
+<script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck data-utmify-prevent-subids async defer></script>
+<!-- Microsoft Clarity -->
+<script>
+if (SVA.CLARITY_ID) {(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script",SVA.CLARITY_ID);}
+</script>
+<!-- Google Analytics -->
+<script>
+if (SVA.GA_ID) { var g=document.createElement('script'); g.async=true; g.src='https://www.googletagmanager.com/gtag/js?id='+SVA.GA_ID; document.head.appendChild(g);
+  window.dataLayer=window.dataLayer||[]; window.gtag=function(){dataLayer.push(arguments)}; gtag('js', new Date()); gtag('config', SVA.GA_ID); }
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Poppins,system-ui,sans-serif;background:#fafaf9;color:#1c1917;line-height:1.5}
+img{max-width:100%;display:block}
+.wrap{max-width:560px;margin:0 auto;padding:0 18px}
+section{padding:36px 0}
+h1{font-size:28px;font-weight:900;line-height:1.15;text-align:center}
+h2{font-size:24px;font-weight:800;text-align:center;line-height:1.2;margin-bottom:18px}
+.top{background:#dc2626;color:#fff;text-align:center;font-weight:700;font-size:14px;padding:9px 12px}
+.sub{text-align:center;font-weight:700;color:#16a34a;margin:12px 0 8px;font-size:18px}
+.txt{text-align:center;color:#44403c;margin-bottom:18px}
+.btn{display:block;width:100%;background:#16a34a;color:#fff;border:0;border-radius:14px;padding:18px 14px;font:800 18px Poppins,sans-serif;text-transform:uppercase;text-align:center;text-decoration:none;cursor:pointer;box-shadow:0 6px 0 #15803d;animation:pulse 1.8s infinite;margin:22px 0 8px}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
+.seals{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;font-size:13px;color:#57534e;margin-top:10px}
+.hero-img{border-radius:16px;margin:16px 0}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.gallery img{border-radius:12px}
+.green{background:#064e3b;color:#fff}.green h2{color:#fff}
+.benefits{display:grid;gap:10px}.benefits div{background:rgba(255,255,255,.1);border-radius:12px;padding:12px 14px;font-weight:600}
+.carousel{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.carousel img{width:72%;flex:0 0 72%;scroll-snap-align:center;border-radius:16px}
+.hint{text-align:center;font-size:13px;color:#78716c;margin-top:6px}
+.rec{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.08);margin-bottom:14px}.rec img{width:100%;aspect-ratio:3/2;object-fit:cover}.rec div{padding:12px 14px}.rec b{display:block;font-weight:800}.rec span{color:#57534e;font-size:14px}
+.more{text-align:center;font-weight:800;font-size:20px;color:#ea580c;margin:20px 0 12px}
+.cats{background:#fff;border-radius:16px;padding:16px;display:grid;gap:8px}.cats div{display:flex;justify-content:space-between;border-bottom:1px solid #e7e5e4;padding-bottom:6px;font-weight:600;font-size:15px}.cats div:last-child{border:0}.cats span{color:#16a34a;white-space:nowrap;margin-left:8px}
+.for li{list-style:none;background:#fff;border-radius:12px;padding:12px 14px;margin-bottom:8px;font-weight:600}.for li:before{content:"✅ "}
+.bonus{background:#fff7ed}.tag{display:inline-block;background:#ea580c;color:#fff;font-weight:800;font-size:12px;border-radius:999px;padding:3px 10px}
+.bcard{background:#fff;border:2px dashed #fdba74;border-radius:16px;padding:14px;margin-bottom:14px;text-align:center}.bcard img{border-radius:12px;margin:10px auto}.bcard h3{font-weight:800}.old{text-decoration:line-through;color:#a8a29e}.free{color:#16a34a;font-weight:800}
+.plan{background:#fff;border:2px solid #e7e5e4;border-radius:18px;padding:20px;margin-bottom:18px;position:relative}
+.plan.best{border:3px solid #16a34a;box-shadow:0 10px 30px rgba(22,163,74,.25);transform:scale(1.02)}
+.plan .badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:#ea580c;color:#fff;font-weight:800;font-size:13px;padding:4px 14px;border-radius:999px;white-space:nowrap}
+.plan h3{font-size:20px;font-weight:800;text-align:center}.plan ul{list-style:none;margin:12px 0}.plan li{padding:4px 0;font-size:15px}.plan li:before{content:"✔ ";color:#16a34a;font-weight:800}
+.price{text-align:center}.price .from{color:#a8a29e;text-decoration:line-through}.price .now{font-size:40px;font-weight:900;color:#16a34a;line-height:1.1}
+.note{text-align:center;font-size:14px;color:#57534e}
+.score{display:flex;gap:16px;align-items:center;background:#fff;border-radius:16px;padding:16px;margin-bottom:14px}.score .n{font-size:44px;font-weight:900}.stars{color:#f59e0b}
+.bars div{display:flex;align-items:center;gap:6px;font-size:12px}.bars i{display:block;height:6px;border-radius:4px;background:#f59e0b}
+.review{background:#fff;border-radius:16px;padding:14px;margin-bottom:12px}.review .who{display:flex;align-items:center;gap:10px;margin:6px 0}.av{width:36px;height:36px;border-radius:50%;background:#d9e8dc;color:#064e3b;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:13px}.review small{color:#78716c}.review img{border-radius:12px;margin-top:10px;max-height:260px;width:100%;object-fit:cover}.review .act{font-size:13px;color:#78716c;margin-top:8px}
+.guar{text-align:center}.guar img{width:150px;margin:0 auto 10px}
+.recv{display:grid;grid-template-columns:1fr 1fr;gap:10px}.recv div{background:#fff;border-radius:14px;padding:14px;text-align:center;font-weight:700}.recv small{display:block;font-weight:400;color:#57534e;font-size:13px}
+details{background:#fff;border-radius:12px;padding:14px;margin-bottom:8px}summary{font-weight:700;cursor:pointer}details p{margin-top:8px;color:#44403c}
+footer{text-align:center;font-size:13px;color:#78716c;padding:28px 18px 40px}
+</style>
+</head>
+<body>
+
+<div class="top">⏰ A promoção dessa página acaba hoje, <span class="hoje"></span></div>
+
+<section><div class="wrap">
+  <h1>365 Receitas Sem Açúcar, Sem Glúten e Sem Lactose</h1>
+  <p class="sub">Receitas práticas para comer bem todos os dias sem abrir mão do prazer à mesa</p>
+  <img class="hero-img" src="assets/capas/365-receitas-sem-acucar-sem-gluten-sem-lactose.png" alt="365 Receitas Sem Açúcar, Sem Glúten e Sem Lactose">
+  <p class="txt">Bolos, pães, sobremesas, lanches e refeições em versões leves e deliciosas para transformar sua rotina.</p>
+  <a class="btn" href="#planos">QUERO AS 365 RECEITAS!</a>
+  <div class="seals"><span>📱 Acesso imediato por e-mail e WhatsApp</span><span>🔒 Compra 100% segura</span><span>🛡️ 15 dias de garantia</span></div>
+  <div class="gallery">
+    <img src="assets/receitas/bolo-cenoura.jpg" alt="Receita 1"><img src="assets/receitas/brownie.jpg" alt="Receita 2">
+    <img src="assets/receitas/lasanha.jpg" alt="Receita 3"><img src="assets/receitas/pao-caseiro.jpg" alt="Receita 4">
+  </div>
+</div></section>
+
+<section class="green"><div class="wrap">
+  <h2>Benefícios do Produto:</h2>
+  <div class="benefits">
+    <div>🍰 365 receitas doces e salgadas</div><div>🌿 Sem açúcar, sem glúten e sem lactose</div>
+    <div>📖 Receitas simples e ilustradas</div><div>🍽️ Café, almoço, jantar e sobremesa</div>
+    <div>🪶 Mais leveza sem perder o sabor</div><div>👩‍🍳 Fáceis para quem não tem prática</div>
+    <div>✨ Adeus à mesmice e ao sem graça</div><div>📱 Acesso no celular ou impresso</div>
+  </div>
+  <a class="btn" href="#planos">SIM, QUERO COMER BEM COM MAIS LEVEZA</a>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Veja o que estão dizendo das receitas:</h2>
+  <div class="carousel">
+    <img src="assets/depoimentos/dep1.png" alt="Depoimento 1"><img src="assets/depoimentos/dep2.png" alt="Depoimento 2">
+    <img src="assets/depoimentos/dep3.png" alt="Depoimento 3"><img src="assets/depoimentos/dep4.png" alt="Depoimento 4">
+  </div>
+  <p class="hint">Arraste para ver mais depoimentos 👉</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>VEJA O QUE VOCÊ VAI PREPARAR:</h2>
+  <div class="rec"><img src="assets/receitas/bolo-cenoura.jpg" alt="Bolo de cenoura"><div><b>BOLO DE CENOURA COM COBERTURA CREMOSA</b><span>Fofinho, doce na medida e sem açúcar refinado</span></div></div>
+  <div class="rec"><img src="assets/receitas/pao-caseiro.jpg" alt="Pão caseiro"><div><b>PÃO CASEIRO SEM GLÚTEN</b><span>Macio, simples e perfeito para o café da manhã</span></div></div>
+  <div class="rec"><img src="assets/receitas/panqueca-banana.jpg" alt="Panqueca"><div><b>PANQUECA LEVE DE BANANA</b><span>Rápida, nutritiva e sem lactose</span></div></div>
+  <div class="rec"><img src="assets/receitas/lasanha.jpg" alt="Lasanha"><div><b>LASANHA CREMOSA SEM GLÚTEN</b><span>Confortável, saborosa e perfeita para a família</span></div></div>
+  <div class="rec"><img src="assets/receitas/brigadeiro.jpg" alt="Brigadeiro"><div><b>BRIGADEIRO SEM AÇÚCAR</b><span>Cremoso, chocolatudo e sem culpa</span></div></div>
+  <div class="rec"><img src="assets/receitas/torta-frango.jpg" alt="Torta de frango"><div><b>TORTA SALGADA DE FRANGO</b><span>Prática, leve e ótima para qualquer refeição</span></div></div>
+  <div class="rec"><img src="assets/receitas/brownie.jpg" alt="Brownie"><div><b>BROWNIE FIT DE CHOCOLATE</b><span>Úmido, intenso e sem farinha de trigo</span></div></div>
+  <div class="rec"><img src="assets/receitas/cookie.jpg" alt="Cookie"><div><b>COOKIE CROCANTE SEM GLÚTEN</b><span>Crocante por fora, macio por dentro</span></div></div>
+  <p class="more">+ 357 OUTRAS receitas incríveis da Chef Luana!</p>
+  <img src="assets/capas/500-receitas-sem-acucar-sem-gluten-sem-lactose.png" alt="500 Receitas Premium" style="border-radius:14px;margin-bottom:14px">
+  <p class="txt"><b>Divididas em categorias completas:</b></p>
+  <div class="cats">
+    <div>Café da Manhã Leve<span>50 receitas</span></div><div>Pães, Bolos e Massas Sem Glúten<span>55 receitas</span></div>
+    <div>Almoços e Jantares Práticos<span>70 receitas</span></div><div>Lanches e Salgados Saudáveis<span>50 receitas</span></div>
+    <div>Sobremesas Sem Açúcar<span>65 receitas</span></div><div>Receitas Sem Lactose Cremosas<span>35 receitas</span></div>
+    <div>Molhos, Cremes e Acompanhamentos<span>25 receitas</span></div><div>Bebidas, Vitaminas e Extras<span>15 receitas</span></div>
+  </div>
+  <a class="btn" href="#planos">QUERO TODAS AS 365 RECEITAS</a>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Este cardápio é perfeito para você que:</h2>
+  <ul class="for">
+    <li>Quer comer melhor sem viver de comida sem graça</li>
+    <li>Sente que açúcar, glúten ou lactose pesam na sua rotina</li>
+    <li>Quer preparar receitas leves, bonitas e saborosas em casa</li>
+    <li>Cansou de procurar opções diferentes e nunca saber o que fazer</li>
+    <li>Precisa de ideias rápidas para o café, almoço, jantar e sobremesa</li>
+    <li>Quer agradar a família mesmo fazendo receitas mais equilibradas</li>
+  </ul>
+</div></section>
+
+<section class="bonus"><div class="wrap">
+  <p style="text-align:center"><span class="tag">🎁 Presente Especial</span></p>
+  <h2 style="margin-top:10px">COMPRE AGORA E RECEBA + 3 bônus exclusivos:</h2>
+  <div class="bcard"><span class="tag">BÔNUS 1</span><img src="assets/capas/bonus-lista-de-compras-essenciais.png" alt="Lista de compras"><h3>Lista de Compras Essenciais</h3><p>Ingredientes certos para montar sua despensa sem erro.</p><p><span class="old">R$ 29,90</span> <span class="free">✓ Grátis Hoje</span></p></div>
+  <div class="bcard"><span class="tag">BÔNUS 2</span><img src="assets/capas/bonus-cardapio-de-30-dias.png" alt="Cardápio de 30 dias"><h3>Cardápio de 30 Dias</h3><p>Ideias prontas para variar suas refeições o mês inteiro.</p><p><span class="old">R$ 39,90</span> <span class="free">✓ Grátis Hoje</span></p></div>
+  <div class="bcard"><span class="tag">BÔNUS 3</span><img src="assets/capas/bonus-guia-de-substituicoes.png" alt="Guia de substituições"><h3>Guia de Substituições</h3><p>Trocas simples para manter sabor, textura e cremosidade.</p><p><span class="old">R$ 24,90</span> <span class="free">✓ Grátis Hoje</span></p></div>
+  <p class="more" style="color:#16a34a">💚 VALOR TOTAL DOS BÔNUS → TUDO GRÁTIS HOJE!</p>
+</div></section>
+
+<section id="planos"><div class="wrap">
+  <h2>Escolha seu plano</h2>
+  <p class="note" style="margin-bottom:24px">Oferta especial por tempo limitado · Acesso imediato ⚡</p>
+  <div class="plan">
+    <h3>Oferta Básica</h3>
+    <ul><li>+365 Receitas Completas</li><li>365 Receitas Sem Açúcar, Glúten e Lactose</li><li>Acesso Vitalício</li><li>Entrega imediata por e-mail e WhatsApp</li></ul>
+    <div class="price"><div class="from">De R$ 97,00</div><div>por apenas</div><div class="now">R$ 10</div></div>
+    <a class="btn checkout" data-plan="basica" data-value="10" href="#planos">COMPRAR AGORA</a>
+  </div>
+  <div class="plan best">
+    <span class="badge">🔥 Mais Vendida</span>
+    <h3>Super Oferta</h3>
+    <ul><li>+500 Receitas Premium</li><li>500 Receitas Sem Açúcar, Glúten e Lactose</li><li>Sobremesas, Pães, Bolos e Massas</li><li>Receitas Cremosas Sem Lactose</li><li>Acesso Vitalício</li><li>Entrega imediata por e-mail e WhatsApp</li>
+      <li><b>Bônus Exclusivos!</b></li><li>🎁 Cardápio de 30 Dias com Refeições Leves</li><li>🎁 Guia de Substituições Inteligentes</li><li>🎁 Lista de Compras Essenciais</li></ul>
+    <div class="price"><div class="from">De R$ 197,00</div><div>por apenas</div><div class="now">R$ 18</div></div>
+    <a class="btn checkout" data-plan="super" data-value="18" href="#planos">COMPRAR AGORA</a>
+  </div>
+  <p class="note">📲 Acesso imediato após a compra · Oferta válida até hoje, <span class="hoje"></span></p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>3.500+ PESSOAS JÁ TRANSFORMARAM SUA ROTINA NA COZINHA</h2>
+  <p class="txt">Veja o que quem já comprou está falando.</p>
+  <div class="score"><div><div class="n">4.9</div><div class="stars">★★★★★</div><small>3.541 avaliações</small></div>
+    <div class="bars" style="flex:1"><div>5<i style="width:88%"></i></div><div>4<i style="width:9%"></i></div><div>3<i style="width:2%"></i></div><div>2<i style="width:1%"></i></div><div>1<i style="width:1%"></i></div></div></div>
+  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">AM</div><div><b>Ana M.</b><br><small>12 de março de 2025</small></div></div><p>Eu achava que receita sem açúcar ficava sem graça, mas o bolo de cenoura me surpreendeu. Ficou fofinho e todo mundo aqui em casa comeu sem perceber diferença.</p><img src="assets/depoimentos/av-ana.png" alt="Receita"><div class="act">🤍 Curtir 34 · 💬 Comentar</div></div>
+  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">JS</div><div><b>Juliana S.</b><br><small>3 de abril de 2025</small></div></div><p>Comprei por causa das sobremesas e já fiz brownie, brigadeiro e panqueca. Tudo simples e gostoso. Agora tenho opção quando bate vontade de doce.</p><img src="assets/depoimentos/av-juliana.jpg" alt="Receita"><div class="act">🤍 Curtir 28 · 💬 Comentar</div></div>
+  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">CF</div><div><b>Camila F.</b><br><small>28 de março de 2025</small></div></div><p>Eu sempre ficava meio pesada depois de comer pão e massa. As versões sem glúten do livro me ajudaram muito a variar o café da manhã e os lanches.</p><img src="assets/depoimentos/av-camila.png" alt="Receita"><div class="act">🤍 Curtir 51 · 💬 Comentar</div></div>
+  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">PR</div><div><b>Patricia R.</b><br><small>18 de fevereiro de 2025</small></div></div><p>Minha filha tem restrição com lactose e eu vivia sem ideia do que fazer. Agora consigo preparar bolo, torta e até receitas cremosas que ela ama.</p><img src="assets/depoimentos/av-patricia.png" alt="Receita"><div class="act">🤍 Curtir 62 · 💬 Comentar</div></div>
+  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">RB</div><div><b>Renata B.</b><br><small>5 de abril de 2025</small></div></div><p>As receitas são bem explicadas e não pedem ingredientes impossíveis. Fiz a torta salgada e virou receita fixa aqui em casa.</p><img src="assets/depoimentos/av-renata.png" alt="Receita"><div class="act">🤍 Curtir 47 · 💬 Comentar</div></div>
+  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">LC</div><div><b>Larissa C.</b><br><small>21 de março de 2025</small></div></div><p>Os cookies sem glúten ficaram perfeitos. Crocantes por fora, macios por dentro. Meu marido nem acreditou que eram sem açúcar refinado.</p><img src="assets/depoimentos/av-larissa.png" alt="Receita"><div class="act">🤍 Curtir 39 · 💬 Comentar</div></div>
+</div></section>
+
+<section class="guar"><div class="wrap">
+  <div style="font-size:72px;line-height:1">🛡️</div>
+  <h2>🛡️ Risco Zero<br>Garantia Incondicional de 15 Dias</h2>
+  <p class="txt">Teste as receitas por 15 dias. Se não ficar 100% satisfeito(a), <b>devolvemos todo o seu dinheiro</b>, sem perguntas.</p>
+  <a class="btn" href="#planos">QUERO COMPRAR COM SEGURANÇA</a>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Como você vai RECEBER:</h2>
+  <p class="txt">Acesso liberado na hora, do seu jeitinho ✨</p>
+  <div class="recv">
+    <div>📧 No seu e-mail<small>Chega logo após a compra</small></div><div>💬 No seu WhatsApp<small>Direto no seu celular</small></div>
+    <div>📱 No Celular<small>Acesse onde estiver</small></div><div>💻 No Computador<small>Tela grande pra cozinhar</small></div>
+    <div>🖨️ Para Imprimir<small>Seu caderno de receitas</small></div><div>⚡ Envio Imediato<small>Liberado em segundos</small></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>FAQ<br>Dúvidas Frequentes</h2>
+  <details><summary>As receitas ficam gostosas de verdade?</summary><p>Sim. As receitas foram pensadas para manter sabor, textura e aparência de comida comum, mas em versões sem açúcar, sem glúten e sem lactose. A ideia é comer melhor sem sentir que está em uma dieta sem graça.</p></details>
+  <details><summary>São receitas saudáveis de verdade?</summary><p>São receitas mais leves e equilibradas, feitas para quem quer reduzir açúcar, glúten e lactose no dia a dia. Ainda assim, o foco é praticidade e sabor, com opções para diferentes momentos da rotina.</p></details>
+  <details><summary>Preciso comprar ingredientes caros ou difíceis?</summary><p>Não. A maior parte das receitas usa ingredientes acessíveis e fáceis de encontrar em mercados comuns. O objetivo é facilitar sua vida, não complicar.</p></details>
+  <details><summary>As receitas servem para a família toda?</summary><p>Sim. As receitas foram criadas para agradar adultos, crianças e pessoas que querem comer de forma mais leve, mesmo sem ter restrições alimentares.</p></details>
+  <details><summary>São receitas simples de fazer?</summary><p>Sim. O material foi feito para a cozinha do dia a dia, com passo a passo direto, ingredientes organizados e preparos fáceis de acompanhar.</p></details>
+  <details><summary>Preciso saber cozinhar para aproveitar?</summary><p>Não. Mesmo quem tem pouca prática consegue acompanhar as receitas, porque o conteúdo é simples, didático e pensado para iniciantes.</p></details>
+  <details><summary>Como vou receber o produto?</summary><p>Logo após a confirmação do pagamento, você recebe o acesso no seu e-mail e no seu WhatsApp.</p></details>
+  <details><summary>E se eu não gostar?</summary><p>Você tem 15 dias de garantia incondicional. Se não ficar satisfeito(a), basta solicitar o reembolso dentro do prazo e seu dinheiro será devolvido.</p></details>
+  <details><summary>Por quanto tempo tenho acesso?</summary><p>O acesso é vitalício. Você compra uma vez e pode consultar as receitas sempre que quiser.</p></details>
+  <a class="btn" href="#planos">VER OFERTA</a>
+</div></section>
+
+<footer>
+  <p><b>365 Receitas Sem Açúcar, Sem Glúten e Sem Lactose</b></p>
+  <p>As receitas não substituem orientação médica ou nutricional.</p>
+  <p>© <span id="ano"></span> Todos os direitos reservados.</p>
+</footer>
+
+<script>
+// data do dia (fuso de Brasília)
+var hoje = new Date().toLocaleDateString('pt-BR', {timeZone: 'America/Sao_Paulo'});
+document.querySelectorAll('.hoje').forEach(function(e){ e.textContent = hoje; });
+document.getElementById('ano').textContent = new Date().getFullYear();
+// links de checkout (Kiwify) + InitiateCheckout no pixel
+document.querySelectorAll('.checkout').forEach(function(a){
+  var url = a.dataset.plan === 'super' ? SVA.CHECKOUT_SUPER : SVA.CHECKOUT_BASICA;
+  if (url) a.href = url;
+  a.addEventListener('click', function(){
+    if (window.fbq) fbq('track', 'InitiateCheckout', {currency: 'BRL', value: Number(a.dataset.value), content_name: a.dataset.plan});
+    if (window.gtag) gtag('event', 'begin_checkout', {currency: 'BRL', value: Number(a.dataset.value)});
+  });
+});
+// botões internos rolam suave até os planos
+document.querySelectorAll('a[href="#planos"]:not(.checkout)').forEach(function(a){ a.addEventListener('click', function(e){ e.preventDefault(); document.getElementById('planos').scrollIntoView({behavior:'smooth'}); }); });
+</script>
+</body>
+</html>
