@@ -7,7 +7,7 @@
 <meta name="description" content="365 receitas práticas e saborosas sem açúcar, sem glúten e sem lactose. Acesso imediato por e-mail e WhatsApp. Garantia de 15 dias.">
 <meta property="og:title" content="365 Receitas Sem Açúcar, Sem Glúten e Sem Lactose">
 <meta property="og:description" content="Receitas práticas para comer bem todos os dias sem abrir mão do prazer à mesa.">
-<meta property="og:image" content="assets/capas/365-receitas-sem-acucar-sem-gluten-sem-lactose.png">
+<meta property="og:image" content="assets/capas/365-receitas-sem-acucar-sem-gluten-sem-lactose.webp">
 
 <!-- ===================== CONFIGURAÇÃO (só IDs públicos; nada de chave secreta aqui) ===================== -->
 <script>
@@ -28,7 +28,7 @@ fbq('init', SVA.META_PIXEL_ID); fbq('track', 'PageView');
 fbq('track', 'ViewContent', {content_name: '365 Receitas', currency: 'BRL', value: 10});
 }
 </script>
-<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1189287026816339&ev=PageView&noscript=1"></noscript>
+<noscript><img loading="lazy" height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1189287026816339&ev=PageView&noscript=1"></noscript>
 <!-- UTMify: repassa as UTMs para o checkout -->
 <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck data-utmify-prevent-subids async defer></script>
 <!-- Microsoft Clarity -->
@@ -57,7 +57,9 @@ h2{font-size:24px;font-weight:800;text-align:center;line-height:1.2;margin-botto
 .btn{display:block;width:100%;background:#16a34a;color:#fff;border:0;border-radius:14px;padding:18px 14px;font:800 18px Poppins,sans-serif;text-transform:uppercase;text-align:center;text-decoration:none;cursor:pointer;box-shadow:0 6px 0 #15803d;animation:pulse 1.8s infinite;margin:22px 0 8px}
 @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
 .seals{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;font-size:13px;color:#57534e;margin-top:10px}
-.hero-img{border-radius:16px;margin:16px 0}
+.hero-img{border-radius:16px;margin:12px auto;width:72%;max-width:340px}
+html{scroll-behavior:smooth}
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);box-shadow:0 -4px 18px rgba(0,0,0,.12);transform:translateY(110%);transition:transform .25s;z-index:50}.sticky-cta.on{transform:none}.sticky-cta .btn{margin:0;padding:14px}@media(min-width:900px){.sticky-cta{display:none}}
 .gallery{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.gallery img{border-radius:12px}
 .green{background:#064e3b;color:#fff}.green h2{color:#fff}
 .benefits{display:grid;gap:10px}.benefits div{background:rgba(255,255,255,.1);border-radius:12px;padding:12px 14px;font-weight:600}
@@ -91,13 +93,13 @@ footer{text-align:center;font-size:13px;color:#78716c;padding:28px 18px 40px}
 <section><div class="wrap">
   <h1>365 Receitas Sem Açúcar, Sem Glúten e Sem Lactose</h1>
   <p class="sub">Receitas práticas para comer bem todos os dias sem abrir mão do prazer à mesa</p>
-  <img class="hero-img" src="assets/capas/365-receitas-sem-acucar-sem-gluten-sem-lactose.png" alt="365 Receitas Sem Açúcar, Sem Glúten e Sem Lactose">
-  <p class="txt">Bolos, pães, sobremesas, lanches e refeições em versões leves e deliciosas para transformar sua rotina.</p>
+  <img class="hero-img" fetchpriority="high" src="assets/capas/365-receitas-sem-acucar-sem-gluten-sem-lactose.webp" alt="365 Receitas Sem Açúcar, Sem Glúten e Sem Lactose">
   <a class="btn" href="#planos">QUERO AS 365 RECEITAS!</a>
+  <p class="txt">Bolos, pães, sobremesas, lanches e refeições em versões leves e deliciosas para transformar sua rotina.</p>
   <div class="seals"><span>📱 Acesso imediato por e-mail e WhatsApp</span><span>🔒 Compra 100% segura</span><span>🛡️ 15 dias de garantia</span></div>
   <div class="gallery">
-    <img src="assets/receitas/bolo-cenoura.jpg" alt="Receita 1"><img src="assets/receitas/brownie.jpg" alt="Receita 2">
-    <img src="assets/receitas/lasanha.jpg" alt="Receita 3"><img src="assets/receitas/pao-caseiro.jpg" alt="Receita 4">
+    <img loading="lazy" src="assets/receitas/bolo-cenoura.webp" alt="Receita 1"><img loading="lazy" src="assets/receitas/brownie.webp" alt="Receita 2">
+    <img loading="lazy" src="assets/receitas/lasanha.webp" alt="Receita 3"><img loading="lazy" src="assets/receitas/pao-caseiro.webp" alt="Receita 4">
   </div>
 </div></section>
 
@@ -115,24 +117,24 @@ footer{text-align:center;font-size:13px;color:#78716c;padding:28px 18px 40px}
 <section><div class="wrap">
   <h2>Veja o que estão dizendo das receitas:</h2>
   <div class="carousel">
-    <img src="assets/depoimentos/dep1.png" alt="Depoimento 1"><img src="assets/depoimentos/dep2.png" alt="Depoimento 2">
-    <img src="assets/depoimentos/dep3.png" alt="Depoimento 3"><img src="assets/depoimentos/dep4.png" alt="Depoimento 4">
+    <img loading="lazy" src="assets/depoimentos/dep1.webp" alt="Depoimento 1"><img loading="lazy" src="assets/depoimentos/dep2.webp" alt="Depoimento 2">
+    <img loading="lazy" src="assets/depoimentos/dep3.webp" alt="Depoimento 3"><img loading="lazy" src="assets/depoimentos/dep4.webp" alt="Depoimento 4">
   </div>
   <p class="hint">Arraste para ver mais depoimentos 👉</p>
 </div></section>
 
 <section><div class="wrap">
   <h2>VEJA O QUE VOCÊ VAI PREPARAR:</h2>
-  <div class="rec"><img src="assets/receitas/bolo-cenoura.jpg" alt="Bolo de cenoura"><div><b>BOLO DE CENOURA COM COBERTURA CREMOSA</b><span>Fofinho, doce na medida e sem açúcar refinado</span></div></div>
-  <div class="rec"><img src="assets/receitas/pao-caseiro.jpg" alt="Pão caseiro"><div><b>PÃO CASEIRO SEM GLÚTEN</b><span>Macio, simples e perfeito para o café da manhã</span></div></div>
-  <div class="rec"><img src="assets/receitas/panqueca-banana.jpg" alt="Panqueca"><div><b>PANQUECA LEVE DE BANANA</b><span>Rápida, nutritiva e sem lactose</span></div></div>
-  <div class="rec"><img src="assets/receitas/lasanha.jpg" alt="Lasanha"><div><b>LASANHA CREMOSA SEM GLÚTEN</b><span>Confortável, saborosa e perfeita para a família</span></div></div>
-  <div class="rec"><img src="assets/receitas/brigadeiro.jpg" alt="Brigadeiro"><div><b>BRIGADEIRO SEM AÇÚCAR</b><span>Cremoso, chocolatudo e sem culpa</span></div></div>
-  <div class="rec"><img src="assets/receitas/torta-frango.jpg" alt="Torta de frango"><div><b>TORTA SALGADA DE FRANGO</b><span>Prática, leve e ótima para qualquer refeição</span></div></div>
-  <div class="rec"><img src="assets/receitas/brownie.jpg" alt="Brownie"><div><b>BROWNIE FIT DE CHOCOLATE</b><span>Úmido, intenso e sem farinha de trigo</span></div></div>
-  <div class="rec"><img src="assets/receitas/cookie.jpg" alt="Cookie"><div><b>COOKIE CROCANTE SEM GLÚTEN</b><span>Crocante por fora, macio por dentro</span></div></div>
+  <div class="rec"><img loading="lazy" src="assets/receitas/bolo-cenoura.webp" alt="Bolo de cenoura"><div><b>BOLO DE CENOURA COM COBERTURA CREMOSA</b><span>Fofinho, doce na medida e sem açúcar refinado</span></div></div>
+  <div class="rec"><img loading="lazy" src="assets/receitas/pao-caseiro.webp" alt="Pão caseiro"><div><b>PÃO CASEIRO SEM GLÚTEN</b><span>Macio, simples e perfeito para o café da manhã</span></div></div>
+  <div class="rec"><img loading="lazy" src="assets/receitas/panqueca-banana.webp" alt="Panqueca"><div><b>PANQUECA LEVE DE BANANA</b><span>Rápida, nutritiva e sem lactose</span></div></div>
+  <div class="rec"><img loading="lazy" src="assets/receitas/lasanha.webp" alt="Lasanha"><div><b>LASANHA CREMOSA SEM GLÚTEN</b><span>Confortável, saborosa e perfeita para a família</span></div></div>
+  <div class="rec"><img loading="lazy" src="assets/receitas/brigadeiro.webp" alt="Brigadeiro"><div><b>BRIGADEIRO SEM AÇÚCAR</b><span>Cremoso, chocolatudo e sem culpa</span></div></div>
+  <div class="rec"><img loading="lazy" src="assets/receitas/torta-frango.webp" alt="Torta de frango"><div><b>TORTA SALGADA DE FRANGO</b><span>Prática, leve e ótima para qualquer refeição</span></div></div>
+  <div class="rec"><img loading="lazy" src="assets/receitas/brownie.webp" alt="Brownie"><div><b>BROWNIE FIT DE CHOCOLATE</b><span>Úmido, intenso e sem farinha de trigo</span></div></div>
+  <div class="rec"><img loading="lazy" src="assets/receitas/cookie.webp" alt="Cookie"><div><b>COOKIE CROCANTE SEM GLÚTEN</b><span>Crocante por fora, macio por dentro</span></div></div>
   <p class="more">+ 357 OUTRAS receitas incríveis da Chef Luana!</p>
-  <img src="assets/capas/500-receitas-sem-acucar-sem-gluten-sem-lactose.png" alt="500 Receitas Premium" style="border-radius:14px;margin-bottom:14px">
+  <img loading="lazy" src="assets/capas/500-receitas-sem-acucar-sem-gluten-sem-lactose.webp" alt="500 Receitas Premium" style="border-radius:14px;margin-bottom:14px">
   <p class="txt"><b>Divididas em categorias completas:</b></p>
   <div class="cats">
     <div>Café da Manhã Leve<span>50 receitas</span></div><div>Pães, Bolos e Massas Sem Glúten<span>55 receitas</span></div>
@@ -158,9 +160,9 @@ footer{text-align:center;font-size:13px;color:#78716c;padding:28px 18px 40px}
 <section class="bonus"><div class="wrap">
   <p style="text-align:center"><span class="tag">🎁 Presente Especial</span></p>
   <h2 style="margin-top:10px">COMPRE AGORA E RECEBA + 3 bônus exclusivos:</h2>
-  <div class="bcard"><span class="tag">BÔNUS 1</span><img src="assets/capas/bonus-lista-de-compras-essenciais.png" alt="Lista de compras"><h3>Lista de Compras Essenciais</h3><p>Ingredientes certos para montar sua despensa sem erro.</p><p><span class="old">R$ 29,90</span> <span class="free">✓ Grátis Hoje</span></p></div>
-  <div class="bcard"><span class="tag">BÔNUS 2</span><img src="assets/capas/bonus-cardapio-de-30-dias.png" alt="Cardápio de 30 dias"><h3>Cardápio de 30 Dias</h3><p>Ideias prontas para variar suas refeições o mês inteiro.</p><p><span class="old">R$ 39,90</span> <span class="free">✓ Grátis Hoje</span></p></div>
-  <div class="bcard"><span class="tag">BÔNUS 3</span><img src="assets/capas/bonus-guia-de-substituicoes.png" alt="Guia de substituições"><h3>Guia de Substituições</h3><p>Trocas simples para manter sabor, textura e cremosidade.</p><p><span class="old">R$ 24,90</span> <span class="free">✓ Grátis Hoje</span></p></div>
+  <div class="bcard"><span class="tag">BÔNUS 1</span><img loading="lazy" src="assets/capas/bonus-lista-de-compras-essenciais.webp" alt="Lista de compras"><h3>Lista de Compras Essenciais</h3><p>Ingredientes certos para montar sua despensa sem erro.</p><p><span class="old">R$ 29,90</span> <span class="free">✓ Grátis Hoje</span></p></div>
+  <div class="bcard"><span class="tag">BÔNUS 2</span><img loading="lazy" src="assets/capas/bonus-cardapio-de-30-dias.webp" alt="Cardápio de 30 dias"><h3>Cardápio de 30 Dias</h3><p>Ideias prontas para variar suas refeições o mês inteiro.</p><p><span class="old">R$ 39,90</span> <span class="free">✓ Grátis Hoje</span></p></div>
+  <div class="bcard"><span class="tag">BÔNUS 3</span><img loading="lazy" src="assets/capas/bonus-guia-de-substituicoes.webp" alt="Guia de substituições"><h3>Guia de Substituições</h3><p>Trocas simples para manter sabor, textura e cremosidade.</p><p><span class="old">R$ 24,90</span> <span class="free">✓ Grátis Hoje</span></p></div>
   <p class="more" style="color:#16a34a">💚 VALOR TOTAL DOS BÔNUS → TUDO GRÁTIS HOJE!</p>
 </div></section>
 
@@ -189,12 +191,12 @@ footer{text-align:center;font-size:13px;color:#78716c;padding:28px 18px 40px}
   <p class="txt">Veja o que quem já comprou está falando.</p>
   <div class="score"><div><div class="n">4.9</div><div class="stars">★★★★★</div><small>3.541 avaliações</small></div>
     <div class="bars" style="flex:1"><div>5<i style="width:88%"></i></div><div>4<i style="width:9%"></i></div><div>3<i style="width:2%"></i></div><div>2<i style="width:1%"></i></div><div>1<i style="width:1%"></i></div></div></div>
-  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">AM</div><div><b>Ana M.</b><br><small>12 de março de 2025</small></div></div><p>Eu achava que receita sem açúcar ficava sem graça, mas o bolo de cenoura me surpreendeu. Ficou fofinho e todo mundo aqui em casa comeu sem perceber diferença.</p><img src="assets/depoimentos/av-ana.png" alt="Receita"><div class="act">🤍 Curtir 34 · 💬 Comentar</div></div>
-  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">JS</div><div><b>Juliana S.</b><br><small>3 de abril de 2025</small></div></div><p>Comprei por causa das sobremesas e já fiz brownie, brigadeiro e panqueca. Tudo simples e gostoso. Agora tenho opção quando bate vontade de doce.</p><img src="assets/depoimentos/av-juliana.jpg" alt="Receita"><div class="act">🤍 Curtir 28 · 💬 Comentar</div></div>
-  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">CF</div><div><b>Camila F.</b><br><small>28 de março de 2025</small></div></div><p>Eu sempre ficava meio pesada depois de comer pão e massa. As versões sem glúten do livro me ajudaram muito a variar o café da manhã e os lanches.</p><img src="assets/depoimentos/av-camila.png" alt="Receita"><div class="act">🤍 Curtir 51 · 💬 Comentar</div></div>
-  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">PR</div><div><b>Patricia R.</b><br><small>18 de fevereiro de 2025</small></div></div><p>Minha filha tem restrição com lactose e eu vivia sem ideia do que fazer. Agora consigo preparar bolo, torta e até receitas cremosas que ela ama.</p><img src="assets/depoimentos/av-patricia.png" alt="Receita"><div class="act">🤍 Curtir 62 · 💬 Comentar</div></div>
-  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">RB</div><div><b>Renata B.</b><br><small>5 de abril de 2025</small></div></div><p>As receitas são bem explicadas e não pedem ingredientes impossíveis. Fiz a torta salgada e virou receita fixa aqui em casa.</p><img src="assets/depoimentos/av-renata.png" alt="Receita"><div class="act">🤍 Curtir 47 · 💬 Comentar</div></div>
-  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">LC</div><div><b>Larissa C.</b><br><small>21 de março de 2025</small></div></div><p>Os cookies sem glúten ficaram perfeitos. Crocantes por fora, macios por dentro. Meu marido nem acreditou que eram sem açúcar refinado.</p><img src="assets/depoimentos/av-larissa.png" alt="Receita"><div class="act">🤍 Curtir 39 · 💬 Comentar</div></div>
+  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">AM</div><div><b>Ana M.</b><br><small>12 de março de 2025</small></div></div><p>Eu achava que receita sem açúcar ficava sem graça, mas o bolo de cenoura me surpreendeu. Ficou fofinho e todo mundo aqui em casa comeu sem perceber diferença.</p><img loading="lazy" src="assets/depoimentos/av-ana.webp" alt="Receita"><div class="act">🤍 Curtir 34 · 💬 Comentar</div></div>
+  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">JS</div><div><b>Juliana S.</b><br><small>3 de abril de 2025</small></div></div><p>Comprei por causa das sobremesas e já fiz brownie, brigadeiro e panqueca. Tudo simples e gostoso. Agora tenho opção quando bate vontade de doce.</p><img loading="lazy" src="assets/depoimentos/av-juliana.webp" alt="Receita"><div class="act">🤍 Curtir 28 · 💬 Comentar</div></div>
+  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">CF</div><div><b>Camila F.</b><br><small>28 de março de 2025</small></div></div><p>Eu sempre ficava meio pesada depois de comer pão e massa. As versões sem glúten do livro me ajudaram muito a variar o café da manhã e os lanches.</p><img loading="lazy" src="assets/depoimentos/av-camila.webp" alt="Receita"><div class="act">🤍 Curtir 51 · 💬 Comentar</div></div>
+  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">PR</div><div><b>Patricia R.</b><br><small>18 de fevereiro de 2025</small></div></div><p>Minha filha tem restrição com lactose e eu vivia sem ideia do que fazer. Agora consigo preparar bolo, torta e até receitas cremosas que ela ama.</p><img loading="lazy" src="assets/depoimentos/av-patricia.webp" alt="Receita"><div class="act">🤍 Curtir 62 · 💬 Comentar</div></div>
+  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">RB</div><div><b>Renata B.</b><br><small>5 de abril de 2025</small></div></div><p>As receitas são bem explicadas e não pedem ingredientes impossíveis. Fiz a torta salgada e virou receita fixa aqui em casa.</p><img loading="lazy" src="assets/depoimentos/av-renata.webp" alt="Receita"><div class="act">🤍 Curtir 47 · 💬 Comentar</div></div>
+  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">LC</div><div><b>Larissa C.</b><br><small>21 de março de 2025</small></div></div><p>Os cookies sem glúten ficaram perfeitos. Crocantes por fora, macios por dentro. Meu marido nem acreditou que eram sem açúcar refinado.</p><img loading="lazy" src="assets/depoimentos/av-larissa.webp" alt="Receita"><div class="act">🤍 Curtir 39 · 💬 Comentar</div></div>
 </div></section>
 
 <section class="guar"><div class="wrap">
@@ -251,5 +253,7 @@ document.querySelectorAll('.checkout').forEach(function(a){
 // botões internos rolam suave até os planos
 document.querySelectorAll('a[href="#planos"]:not(.checkout)').forEach(function(a){ a.addEventListener('click', function(e){ e.preventDefault(); document.getElementById('planos').scrollIntoView({behavior:'smooth'}); }); });
 </script>
+<div class="sticky-cta" id="stickyCta"><a class="btn" href="#planos">QUERO AS 365 RECEITAS!</a></div>
+<script>(function(){var s=document.getElementById("stickyCta"),hero=document.querySelector(".hero-img"),pl=document.getElementById("planos");function u(){var hb=hero.getBoundingClientRect().bottom,pr=pl.getBoundingClientRect(),vh=innerHeight;s.classList.toggle("on",hb<0&&!(pr.top<vh&&pr.bottom>0));}addEventListener("scroll",u,{passive:true});u();})();</script>
 </body>
 </html>
