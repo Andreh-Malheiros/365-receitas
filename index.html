@@ -18,13 +18,15 @@ window.SVA = {
   CHECKOUT_BASICA: "https://pay.kiwify.com.br/9bG3XFZ",                // link Kiwify — Oferta Básica R$10 (Gerenciador de Produtos)
   CHECKOUT_SUPER: "https://pay.kiwify.com.br/H0MzEp1"                  // link Kiwify — Super Oferta R$18 (Gerenciador de Produtos)
 };
+// Só rastreia no domínio oficial (bloqueia localhost e prévias).
+if (location.hostname !== '365-receitas-lac.vercel.app') { SVA.META_PIXEL_ID = ''; SVA.CLARITY_ID = ''; SVA.GA_ID = ''; }
 </script>
 
 <!-- Meta Pixel -->
 <script>
 if (SVA.META_PIXEL_ID) {
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', SVA.META_PIXEL_ID); fbq('track', 'PageView');
+fbq('set', 'autoConfig', false, SVA.META_PIXEL_ID); fbq('init', SVA.META_PIXEL_ID); fbq('track', 'PageView');
 fbq('track', 'ViewContent', {content_name: '365 Receitas', currency: 'BRL', value: 10});
 }
 </script>
@@ -257,7 +259,7 @@ document.querySelectorAll('.checkout').forEach(function(a){
   var url = a.dataset.plan === 'super' ? SVA.CHECKOUT_SUPER : SVA.CHECKOUT_BASICA;
   if (url) a.href = url;
   a.addEventListener('click', function(){
-    if (window.fbq) fbq('track', 'InitiateCheckout', {currency: 'BRL', value: Number(a.dataset.value), content_name: a.dataset.plan});
+    if (window.fbq) fbq('trackCustom', 'ClicouComprar', {currency: 'BRL', value: Number(a.dataset.value), content_name: a.dataset.plan});
     if (window.gtag) gtag('event', 'begin_checkout', {currency: 'BRL', value: Number(a.dataset.value)});
   });
 });
