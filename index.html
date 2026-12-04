@@ -65,6 +65,7 @@ html{scroll-behavior:smooth}
 .benefits{display:grid;gap:10px}.benefits div{background:rgba(255,255,255,.1);border-radius:12px;padding:12px 14px;font-weight:600}
 .carousel{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.carousel img{width:72%;flex:0 0 72%;scroll-snap-align:center;border-radius:16px}
 .hint{text-align:center;font-size:13px;color:#78716c;margin-top:6px}
+.recgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.recgrid .rec{margin:0}.recgrid .rec img{aspect-ratio:1/1}.recgrid .rec div{padding:9px 10px}.recgrid .rec b{font-size:12.5px;line-height:1.25}.recgrid .rec span{font-size:12px;line-height:1.3;display:block;margin-top:3px}@media(min-width:700px){.recgrid{grid-template-columns:repeat(4,1fr)}}
 .rec{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.08);margin-bottom:14px}.rec img{width:100%;aspect-ratio:3/2;object-fit:cover}.rec div{padding:12px 14px}.rec b{display:block;font-weight:800}.rec span{color:#57534e;font-size:14px}
 .more{text-align:center;font-weight:800;font-size:20px;color:#ea580c;margin:20px 0 12px}
 .cats{background:#fff;border-radius:16px;padding:16px;display:grid;gap:8px}.cats div{display:flex;justify-content:space-between;border-bottom:1px solid #e7e5e4;padding-bottom:6px;font-weight:600;font-size:15px}.cats div:last-child{border:0}.cats span{color:#16a34a;white-space:nowrap;margin-left:8px}
@@ -126,6 +127,7 @@ footer{text-align:center;font-size:13px;color:#78716c;padding:28px 18px 40px}
 
 <section><div class="wrap">
   <h2>VEJA O QUE VOCÊ VAI PREPARAR:</h2>
+  <div class="recgrid">
   <div class="rec"><img loading="lazy" src="assets/receitas/bolo-cenoura.webp" alt="Bolo de cenoura"><div><b>BOLO DE CENOURA COM COBERTURA CREMOSA</b><span>Fofinho, doce na medida e sem açúcar refinado</span></div></div>
   <div class="rec"><img loading="lazy" src="assets/receitas/pao-caseiro.webp" alt="Pão caseiro"><div><b>PÃO CASEIRO SEM GLÚTEN</b><span>Macio, simples e perfeito para o café da manhã</span></div></div>
   <div class="rec"><img loading="lazy" src="assets/receitas/panqueca-banana.webp" alt="Panqueca"><div><b>PANQUECA LEVE DE BANANA</b><span>Rápida, nutritiva e sem lactose</span></div></div>
@@ -134,6 +136,7 @@ footer{text-align:center;font-size:13px;color:#78716c;padding:28px 18px 40px}
   <div class="rec"><img loading="lazy" src="assets/receitas/torta-frango.webp" alt="Torta de frango"><div><b>TORTA SALGADA DE FRANGO</b><span>Prática, leve e ótima para qualquer refeição</span></div></div>
   <div class="rec"><img loading="lazy" src="assets/receitas/brownie.webp" alt="Brownie"><div><b>BROWNIE FIT DE CHOCOLATE</b><span>Úmido, intenso e sem farinha de trigo</span></div></div>
   <div class="rec"><img loading="lazy" src="assets/receitas/cookie.webp" alt="Cookie"><div><b>COOKIE CROCANTE SEM GLÚTEN</b><span>Crocante por fora, macio por dentro</span></div></div>
+  </div>
   <p class="more">+ 357 OUTRAS receitas incríveis da Chef Luana!</p>
   <img loading="lazy" src="assets/capas/500-receitas-sem-acucar-sem-gluten-sem-lactose.webp" alt="500 Receitas Premium" style="border-radius:14px;margin-bottom:14px">
   <p class="txt"><b>Divididas em categorias completas:</b></p>
@@ -167,6 +170,18 @@ footer{text-align:center;font-size:13px;color:#78716c;padding:28px 18px 40px}
   <p class="more" style="color:#16a34a">💚 VALOR TOTAL DOS BÔNUS → TUDO GRÁTIS HOJE!</p>
 </div></section>
 
+<section><div class="wrap">
+  <h2>3.500+ PESSOAS JÁ TRANSFORMARAM SUA ROTINA NA COZINHA</h2>
+  <p class="txt">Veja o que quem já comprou está falando.</p>
+  <div class="score"><div><div class="n">4.9</div><div class="stars">★★★★★</div><small>3.541 avaliações</small></div>
+    <div class="bars" style="flex:1"><div>5<i style="width:88%"></i></div><div>4<i style="width:9%"></i></div><div>3<i style="width:2%"></i></div><div>2<i style="width:1%"></i></div><div>1<i style="width:1%"></i></div></div></div>
+  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">AM</div><div><b>Ana M.</b><br><small>12 de março de 2025</small></div></div><p>Eu achava que receita sem açúcar ficava sem graça, mas o bolo de cenoura me surpreendeu. Ficou fofinho e todo mundo aqui em casa comeu sem perceber diferença.</p><img loading="lazy" src="assets/depoimentos/av-ana.webp" alt="Receita"><div class="act">🤍 Curtir 34 · 💬 Comentar</div></div>
+  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">JS</div><div><b>Juliana S.</b><br><small>3 de abril de 2025</small></div></div><p>Comprei por causa das sobremesas e já fiz brownie, brigadeiro e panqueca. Tudo simples e gostoso. Agora tenho opção quando bate vontade de doce.</p><img loading="lazy" src="assets/depoimentos/av-juliana.webp" alt="Receita"><div class="act">🤍 Curtir 28 · 💬 Comentar</div></div>
+  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">CF</div><div><b>Camila F.</b><br><small>28 de março de 2025</small></div></div><p>Eu sempre ficava meio pesada depois de comer pão e massa. As versões sem glúten do livro me ajudaram muito a variar o café da manhã e os lanches.</p><img loading="lazy" src="assets/depoimentos/av-camila.webp" alt="Receita"><div class="act">🤍 Curtir 51 · 💬 Comentar</div></div>
+  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">PR</div><div><b>Patricia R.</b><br><small>18 de fevereiro de 2025</small></div></div><p>Minha filha tem restrição com lactose e eu vivia sem ideia do que fazer. Agora consigo preparar bolo, torta e até receitas cremosas que ela ama.</p><img loading="lazy" src="assets/depoimentos/av-patricia.webp" alt="Receita"><div class="act">🤍 Curtir 62 · 💬 Comentar</div></div>
+  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">RB</div><div><b>Renata B.</b><br><small>5 de abril de 2025</small></div></div><p>As receitas são bem explicadas e não pedem ingredientes impossíveis. Fiz a torta salgada e virou receita fixa aqui em casa.</p><img loading="lazy" src="assets/depoimentos/av-renata.webp" alt="Receita"><div class="act">🤍 Curtir 47 · 💬 Comentar</div></div>
+  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">LC</div><div><b>Larissa C.</b><br><small>21 de março de 2025</small></div></div><p>Os cookies sem glúten ficaram perfeitos. Crocantes por fora, macios por dentro. Meu marido nem acreditou que eram sem açúcar refinado.</p><img loading="lazy" src="assets/depoimentos/av-larissa.webp" alt="Receita"><div class="act">🤍 Curtir 39 · 💬 Comentar</div></div>
+</div></section>
 <section><div class="wrap"><div class="author"><img loading="lazy" src="assets/chef-luana.webp" alt="Chef Luana Queiroz" width="480" height="480"><span class="eyebrow">Quem criou as receitas</span><h2>Chef Luana Queiroz</h2><p class="role">Chef Executiva · Alas da Serra Restaurante</p><p class="txt">Há mais de 10 anos na cozinha, a Chef Luana Queiroz dedica seu trabalho à alimentação saudável e nutritiva, hoje como Chef Executiva do Alas da Serra Restaurante. Neste livro, ela reuniu receitas sem açúcar, sem glúten e sem lactose que mantêm sabor, textura e aparência de comida de verdade. Tudo com ingredientes de mercado e um passo a passo simples, para você fazer em casa mesmo sem prática.</p></div></div></section>
 <section id="planos"><div class="wrap">
   <h2>Escolha seu plano</h2>
@@ -188,18 +203,7 @@ footer{text-align:center;font-size:13px;color:#78716c;padding:28px 18px 40px}
   <p class="note">📲 Acesso imediato após a compra · Oferta válida até hoje, <span class="hoje"></span></p>
 </div></section>
 
-<section><div class="wrap">
-  <h2>3.500+ PESSOAS JÁ TRANSFORMARAM SUA ROTINA NA COZINHA</h2>
-  <p class="txt">Veja o que quem já comprou está falando.</p>
-  <div class="score"><div><div class="n">4.9</div><div class="stars">★★★★★</div><small>3.541 avaliações</small></div>
-    <div class="bars" style="flex:1"><div>5<i style="width:88%"></i></div><div>4<i style="width:9%"></i></div><div>3<i style="width:2%"></i></div><div>2<i style="width:1%"></i></div><div>1<i style="width:1%"></i></div></div></div>
-  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">AM</div><div><b>Ana M.</b><br><small>12 de março de 2025</small></div></div><p>Eu achava que receita sem açúcar ficava sem graça, mas o bolo de cenoura me surpreendeu. Ficou fofinho e todo mundo aqui em casa comeu sem perceber diferença.</p><img loading="lazy" src="assets/depoimentos/av-ana.webp" alt="Receita"><div class="act">🤍 Curtir 34 · 💬 Comentar</div></div>
-  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">JS</div><div><b>Juliana S.</b><br><small>3 de abril de 2025</small></div></div><p>Comprei por causa das sobremesas e já fiz brownie, brigadeiro e panqueca. Tudo simples e gostoso. Agora tenho opção quando bate vontade de doce.</p><img loading="lazy" src="assets/depoimentos/av-juliana.webp" alt="Receita"><div class="act">🤍 Curtir 28 · 💬 Comentar</div></div>
-  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">CF</div><div><b>Camila F.</b><br><small>28 de março de 2025</small></div></div><p>Eu sempre ficava meio pesada depois de comer pão e massa. As versões sem glúten do livro me ajudaram muito a variar o café da manhã e os lanches.</p><img loading="lazy" src="assets/depoimentos/av-camila.webp" alt="Receita"><div class="act">🤍 Curtir 51 · 💬 Comentar</div></div>
-  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">PR</div><div><b>Patricia R.</b><br><small>18 de fevereiro de 2025</small></div></div><p>Minha filha tem restrição com lactose e eu vivia sem ideia do que fazer. Agora consigo preparar bolo, torta e até receitas cremosas que ela ama.</p><img loading="lazy" src="assets/depoimentos/av-patricia.webp" alt="Receita"><div class="act">🤍 Curtir 62 · 💬 Comentar</div></div>
-  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">RB</div><div><b>Renata B.</b><br><small>5 de abril de 2025</small></div></div><p>As receitas são bem explicadas e não pedem ingredientes impossíveis. Fiz a torta salgada e virou receita fixa aqui em casa.</p><img loading="lazy" src="assets/depoimentos/av-renata.webp" alt="Receita"><div class="act">🤍 Curtir 47 · 💬 Comentar</div></div>
-  <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">LC</div><div><b>Larissa C.</b><br><small>21 de março de 2025</small></div></div><p>Os cookies sem glúten ficaram perfeitos. Crocantes por fora, macios por dentro. Meu marido nem acreditou que eram sem açúcar refinado.</p><img loading="lazy" src="assets/depoimentos/av-larissa.webp" alt="Receita"><div class="act">🤍 Curtir 39 · 💬 Comentar</div></div>
-</div></section>
+
 
 <section class="guar"><div class="wrap">
   <div style="font-size:72px;line-height:1">🛡️</div>
