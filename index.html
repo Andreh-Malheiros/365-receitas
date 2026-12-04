@@ -57,7 +57,7 @@ h2{font-size:24px;font-weight:800;text-align:center;line-height:1.2;margin-botto
 .btn{display:block;width:100%;background:#16a34a;color:#fff;border:0;border-radius:14px;padding:18px 14px;font:800 18px Poppins,sans-serif;text-transform:uppercase;text-align:center;text-decoration:none;cursor:pointer;box-shadow:0 6px 0 #15803d;animation:pulse 1.8s infinite;margin:22px 0 8px}
 @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
 .seals{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;font-size:13px;color:#57534e;margin-top:10px}
-.hero-img{border-radius:16px;margin:12px auto;width:72%;max-width:340px}
+.hero-img{border-radius:16px;margin:12px auto;width:72%;max-width:340px;height:auto}
 html{scroll-behavior:smooth}
 .sticky-cta{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);box-shadow:0 -4px 18px rgba(0,0,0,.12);transform:translateY(110%);transition:transform .25s;z-index:50}.sticky-cta.on{transform:none}.sticky-cta .btn{margin:0;padding:14px}@media(min-width:900px){.sticky-cta{display:none}}
 .gallery{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.gallery img{border-radius:12px}
@@ -87,6 +87,7 @@ details{background:#fff;border-radius:12px;padding:14px;margin-bottom:8px}summar
 footer{text-align:center;font-size:13px;color:#78716c;padding:28px 18px 40px}
 .author{background:#fff;border-radius:22px;padding:24px 18px;text-align:center;box-shadow:0 6px 24px rgba(0,0,0,.08)}.author img{width:140px;height:140px;border-radius:50%;object-fit:cover;margin:0 auto 12px;border:4px solid #16a34a}.author .eyebrow{display:block;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#ea580c}.author h2{margin:4px 0}.author .role{font-weight:700;color:#16a34a}
 .plan-img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;margin-bottom:12px}
+.revcar{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.revcar .review{flex:0 0 84%;scroll-snap-align:center;margin:0}
 </style>
 </head>
 <body>
@@ -175,12 +176,14 @@ footer{text-align:center;font-size:13px;color:#78716c;padding:28px 18px 40px}
   <p class="txt">Veja o que quem já comprou está falando.</p>
   <div class="score"><div><div class="n">4.9</div><div class="stars">★★★★★</div><small>3.541 avaliações</small></div>
     <div class="bars" style="flex:1"><div>5<i style="width:88%"></i></div><div>4<i style="width:9%"></i></div><div>3<i style="width:2%"></i></div><div>2<i style="width:1%"></i></div><div>1<i style="width:1%"></i></div></div></div>
+  <div class="revcar">
   <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">AM</div><div><b>Ana M.</b><br><small>12 de março de 2025</small></div></div><p>Eu achava que receita sem açúcar ficava sem graça, mas o bolo de cenoura me surpreendeu. Ficou fofinho e todo mundo aqui em casa comeu sem perceber diferença.</p><img loading="lazy" src="assets/depoimentos/av-ana.webp" alt="Receita"><div class="act">🤍 Curtir 34 · 💬 Comentar</div></div>
   <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">JS</div><div><b>Juliana S.</b><br><small>3 de abril de 2025</small></div></div><p>Comprei por causa das sobremesas e já fiz brownie, brigadeiro e panqueca. Tudo simples e gostoso. Agora tenho opção quando bate vontade de doce.</p><img loading="lazy" src="assets/depoimentos/av-juliana.webp" alt="Receita"><div class="act">🤍 Curtir 28 · 💬 Comentar</div></div>
   <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">CF</div><div><b>Camila F.</b><br><small>28 de março de 2025</small></div></div><p>Eu sempre ficava meio pesada depois de comer pão e massa. As versões sem glúten do livro me ajudaram muito a variar o café da manhã e os lanches.</p><img loading="lazy" src="assets/depoimentos/av-camila.webp" alt="Receita"><div class="act">🤍 Curtir 51 · 💬 Comentar</div></div>
   <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">PR</div><div><b>Patricia R.</b><br><small>18 de fevereiro de 2025</small></div></div><p>Minha filha tem restrição com lactose e eu vivia sem ideia do que fazer. Agora consigo preparar bolo, torta e até receitas cremosas que ela ama.</p><img loading="lazy" src="assets/depoimentos/av-patricia.webp" alt="Receita"><div class="act">🤍 Curtir 62 · 💬 Comentar</div></div>
   <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">RB</div><div><b>Renata B.</b><br><small>5 de abril de 2025</small></div></div><p>As receitas são bem explicadas e não pedem ingredientes impossíveis. Fiz a torta salgada e virou receita fixa aqui em casa.</p><img loading="lazy" src="assets/depoimentos/av-renata.webp" alt="Receita"><div class="act">🤍 Curtir 47 · 💬 Comentar</div></div>
   <div class="review"><div class="stars">★★★★★</div><div class="who"><div class="av">LC</div><div><b>Larissa C.</b><br><small>21 de março de 2025</small></div></div><p>Os cookies sem glúten ficaram perfeitos. Crocantes por fora, macios por dentro. Meu marido nem acreditou que eram sem açúcar refinado.</p><img loading="lazy" src="assets/depoimentos/av-larissa.webp" alt="Receita"><div class="act">🤍 Curtir 39 · 💬 Comentar</div></div>
+  </div><p class="note" style="text-align:center;margin-top:6px">← Arraste para ver mais avaliações</p>
 </div></section>
 <section><div class="wrap"><div class="author"><img loading="lazy" src="assets/chef-luana.webp" alt="Chef Luana Queiroz" width="480" height="480"><span class="eyebrow">Quem criou as receitas</span><h2>Chef Luana Queiroz</h2><p class="role">Chef Executiva · Alas da Serra Restaurante</p><p class="txt">Há mais de 10 anos na cozinha, a Chef Luana Queiroz dedica seu trabalho à alimentação saudável e nutritiva, hoje como Chef Executiva do Alas da Serra Restaurante. Neste livro, ela reuniu receitas sem açúcar, sem glúten e sem lactose que mantêm sabor, textura e aparência de comida de verdade. Tudo com ingredientes de mercado e um passo a passo simples, para você fazer em casa mesmo sem prática.</p></div></div></section>
 <section id="planos"><div class="wrap">
